@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# C/Rust build artifacts
+*.o
+*.a
+*.dylib
+*.dll
+target/
+
+# Project specific
+*.log
+*.pkl
+*.npy
+*.csv
+benchmark_results/
